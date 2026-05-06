@@ -1,0 +1,26 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 28px;
+}
+
+.button {
+  min-width: 180px;
+  height: 46px;
+  border: 2px solid #1c352d;
+  border-radius: 6px;
+  color: #f8f0e5;
+  background-color: #1c352d;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 200ms ease, box-shadow 200ms ease,
+    background-color 200ms ease, color 200ms ease;
+}
+
+.button:hover,
+.button:focus {
+  color: #1c352d;
+  background-color: #f8f0e5;
+  box-shadow: 0 10px 22px rgba(28, 53, 45, 0.22);
+  transform: scale(1.06);
+}

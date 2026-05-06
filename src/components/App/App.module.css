@@ -1,0 +1,5 @@
+.main {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding: 28px 16px 48px;
+}

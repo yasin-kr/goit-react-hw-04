@@ -1,0 +1,29 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background-color: rgba(28, 53, 45, 0.86);
+}
+
+.modal {
+  width: fit-content;
+  max-width: calc(100vw - 56px);
+  max-height: calc(100vh - 56px);
+  overflow: hidden;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background-color: transparent;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+}
+
+.image {
+  display: block;
+  max-width: calc(100vw - 56px);
+  max-height: calc(100vh - 56px);
+  object-fit: contain;
+}
